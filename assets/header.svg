@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="rashid-mk — Mobile &amp; Full-Stack Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262d" stroke-width="0.6" opacity="0.7"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="0" y="0" width="900" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- Base background -->
+    <rect width="900" height="220" fill="url(#bg)"/>
+    <rect width="900" height="220" fill="url(#grid)"/>
+    <rect width="900" height="220" fill="url(#glow1)"/>
+    <rect width="900" height="220" fill="url(#glow2)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
+
+    <!-- Subtle terminal window dots -->
+    <circle cx="38" cy="34" r="5" fill="#ff5f56" opacity="0.85"/>
+    <circle cx="56" cy="34" r="5" fill="#ffbd2e" opacity="0.85"/>
+    <circle cx="74" cy="34" r="5" fill="#27c93f" opacity="0.85"/>
+    <text x="94" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">~/github/rashid-mk — zsh</text>
+
+    <!-- Main heading -->
+    <text x="38" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#f0f6fc" letter-spacing="-0.8">
+      Rashid <tspan fill="url(#accent)">@rashid-mk</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="38" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#c9d1d9">
+      Mobile &amp; Full-Stack Builder · Privacy-first, offline-first software
+    </text>
+
+    <!-- Prompt line -->
+    <text x="38" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8b949e">
+      <tspan fill="#3fb950">❯</tspan> focus: <tspan fill="#79c0ff">Kotlin</tspan> · <tspan fill="#79c0ff">Jetpack Compose</tspan> · <tspan fill="#79c0ff">TypeScript</tspan> · <tspan fill="#79c0ff">React</tspan> · <tspan fill="#79c0ff">Firebase</tspan>
+    </text>
+
+    <!-- Right-side mini status badge -->
+    <g transform="translate(650, 74)">
+      <rect width="212" height="106" rx="10" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1"/>
+      <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">status.json</text>
+      <circle cx="192" cy="22" r="4" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="16" y1="36" x2="196" y2="36" stroke="#21262d" stroke-width="1"/>
+      <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+        <tspan fill="#a371f7">shipping</tspan>: <tspan fill="#3fb950">"paisa"</tspan>
+      </text>
+      <text x="16" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+        <tspan fill="#a371f7">mode</tspan>: <tspan fill="#79c0ff">"offline-first"</tspan>
+      </text>
+      <text x="16" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#c9d1d9">
+        <tspan fill="#a371f7">hireable</tspan>: <tspan fill="#ffab70">true</tspan>
+      </text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+  </g>
+</svg>
